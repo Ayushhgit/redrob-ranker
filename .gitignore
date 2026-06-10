@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/*.npy
+artifacts/chroma/
+artifacts/meta.json
+tests/sample_50.jsonl
+tests/sample_out.csv
+submission.csv
+candidates.jsonl
+candidates.jsonl.gz
+.venv/

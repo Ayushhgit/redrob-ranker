@@ -1,0 +1,128 @@
+{
+  "job_id": "redrob_senior_ai_engineer_founding",
+  "title": "Senior AI Engineer — Founding Team",
+  "company_stage": "series_a",
+  "locations": {
+    "primary": ["pune", "noida"],
+    "acceptable": ["hyderabad", "mumbai", "delhi", "delhi ncr", "gurgaon", "gurugram", "new delhi", "bengaluru", "bangalore", "chennai", "kolkata"],
+    "country": "India",
+    "relocation_ok": true,
+    "visa_sponsorship": false
+  },
+  "experience": {
+    "min_years": 5,
+    "max_years": 9,
+    "soft_band": true,
+    "ideal_years": [6, 8],
+    "min_applied_ml_years": 3
+  },
+  "aspect_queries": {
+    "retrieval_ranking_production": [
+      "built and deployed an embeddings-based retrieval or semantic search system serving real users in production",
+      "shipped a ranking, search relevance, or recommendation system at meaningful scale to production users",
+      "designed candidate or content matching systems using vector similarity and hybrid retrieval"
+    ],
+    "vector_infra": [
+      "operated vector databases or hybrid search infrastructure such as FAISS, Elasticsearch, OpenSearch, Qdrant, Milvus, Weaviate or Pinecone in production",
+      "managed embedding index refresh, drift and retrieval quality regressions in a live system"
+    ],
+    "llm_engineering": [
+      "integrated large language models into production systems with prompting, fine-tuning or LoRA on top of solid machine learning fundamentals",
+      "built retrieval augmented generation pipelines grounded in classical information retrieval"
+    ],
+    "evaluation_rigor": [
+      "designed evaluation frameworks for ranking systems using NDCG, MRR, MAP and A/B testing",
+      "built offline benchmarks and online experiments to measure search or recommendation quality"
+    ],
+    "nlp_ir_depth": [
+      "applied natural language processing to text understanding, entity extraction or document ranking in production",
+      "worked on query understanding, text embeddings or semantic matching before the LLM era"
+    ],
+    "leadership_mentoring": [
+      "mentored engineers, led a small team or drove technical direction while remaining hands-on with code"
+    ]
+  },
+  "lexical_anchors": [
+    "embedding", "embeddings", "retrieval", "ranking", "re-ranking", "reranking", "search",
+    "recommendation", "recommender", "semantic search", "vector", "faiss", "elasticsearch",
+    "opensearch", "qdrant", "milvus", "weaviate", "pinecone", "bm25", "ndcg", "mrr",
+    "learning-to-rank", "ltr", "sentence-transformers", "bge", "e5", "rag",
+    "fine-tuning", "lora", "qlora", "peft", "nlp", "information retrieval",
+    "a/b test", "ab test", "relevance", "two-tower", "bi-encoder", "cross-encoder"
+  ],
+  "core_skills": [
+    "python", "pytorch", "tensorflow", "machine learning", "deep learning", "nlp",
+    "embeddings", "vector search", "semantic search", "elasticsearch", "opensearch",
+    "faiss", "qdrant", "milvus", "weaviate", "pinecone", "recommendation systems",
+    "ranking", "information retrieval", "rag", "llms", "fine-tuning llms", "lora",
+    "sentence transformers", "transformers", "xgboost", "learning to rank", "mlops",
+    "sql", "spark"
+  ],
+  "adjacent_skills": [
+    "airflow", "kafka", "docker", "kubernetes", "aws", "gcp", "azure", "redis",
+    "postgresql", "fastapi", "data engineering", "feature engineering", "statistics",
+    "experimentation", "hugging face", "onnx", "triton", "ray"
+  ],
+  "negative_requirements": {
+    "consulting_only": {
+      "description": "Entire career at IT services/consulting firms",
+      "companies": ["tcs", "tata consultancy", "infosys", "wipro", "accenture", "cognizant", "capgemini", "hcl", "tech mahindra", "mindtree", "ltimindtree", "mphasis", "deloitte", "ibm consulting", "dxc", "ust global", "virtusa", "hexaware", "zensar", "birlasoft", "coforge", "persistent systems", "genpact"],
+      "penalty_if_only": 0.45,
+      "penalty_if_current_with_product_history": 0.0
+    },
+    "research_only": {
+      "description": "Pure research career without production deployment",
+      "title_markers": ["research scientist", "research engineer", "research fellow", "postdoc", "phd researcher", "research intern", "academic"],
+      "text_markers": ["published papers", "research lab", "academic research"],
+      "production_rescue_markers": ["production", "deployed", "shipped", "launched", "serving", "real users", "live system"],
+      "penalty": 0.6
+    },
+    "title_chaser": {
+      "description": "Company hop every <=20 months with title escalation",
+      "max_avg_tenure_months": 20,
+      "min_jobs": 3,
+      "penalty": 0.35
+    },
+    "cv_speech_only": {
+      "description": "Computer vision / speech / robotics specialist without NLP or IR exposure",
+      "markers": ["computer vision", "image classification", "object detection", "opencv", "yolo", "speech recognition", "asr", "tts", "robotics", "slam", "autonomous driving", "image segmentation", "gans"],
+      "nlp_rescue_markers": ["nlp", "text", "language model", "retrieval", "search", "ranking", "embedding", "recommendation", "information retrieval", "ner", "transformer"],
+      "penalty": 0.5
+    },
+    "langchain_newbie": {
+      "description": "AI experience is only recent LLM-wrapper work without prior production ML",
+      "markers": ["langchain", "prompt engineering", "chatgpt api", "openai api", "gpt-4 api", "llamaindex", "agentic"],
+      "min_pre_llm_ml_months": 18,
+      "penalty": 0.45
+    },
+    "no_recent_hands_on": {
+      "description": "No production code in 18+ months (architecture/management drift)",
+      "title_markers": ["architect", "head of", "director", "vp ", "vice president", "engineering manager", "delivery manager", "program manager"],
+      "hands_on_rescue_markers": ["hands-on", "wrote", "implemented", "coded", "built", "developed"],
+      "penalty": 0.5
+    }
+  },
+  "title_relevance": {
+    "core": ["ml engineer", "machine learning engineer", "ai engineer", "applied ml", "applied scientist", "nlp engineer", "llm engineer", "genai engineer", "senior software engineer (ml)", "ai research engineer", "data scientist", "ai specialist", "mlops engineer", "search engineer", "relevance engineer", "recommendations engineer"],
+    "adjacent": ["data engineer", "backend engineer", "software engineer", "analytics engineer", "senior software engineer", "full stack developer", "platform engineer", "senior data engineer", "data analyst", "junior ml engineer"],
+    "unrelated": ["hr manager", "accountant", "marketing manager", "sales executive", "graphic designer", "content writer", "civil engineer", "mechanical engineer", "customer support", "operations manager", "project manager", "business analyst"]
+  },
+  "behavioral_policy": {
+    "max_inactive_days_full_credit": 30,
+    "inactive_days_zero_credit": 180,
+    "response_rate_floor": 0.10,
+    "notice_period_full_credit_days": 30,
+    "notice_period_zero_credit_days": 90,
+    "salary_band_lpa": [35, 90],
+    "open_to_work_bonus": 0.05
+  },
+  "weights": {
+    "technical_fit": 0.25,
+    "experience_fit": 0.20,
+    "skill_similarity": 0.15,
+    "career_trajectory": 0.10,
+    "leadership": 0.10,
+    "behavioral": 0.10,
+    "recruiter_confidence": 0.10
+  }
+}
