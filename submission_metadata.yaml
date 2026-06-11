@@ -1,0 +1,26 @@
+# Mirror of the portal metadata (submission spec §10.2) — fill team details before upload.
+team_name: "<YOUR_TEAM_NAME>"
+primary_contact:
+  name: "Ayush Raj"
+  email: "ayushraj2005.muz@gmail.com"
+  phone: "<YOUR_PHONE>"
+github_repository: "https://github.com/<USERNAME>/redrob-ranker"
+sandbox_link: "<HUGGINGFACE_SPACE_OR_DOCKER_PULL_LINK>"
+ai_tools_declared:
+  - Claude
+compute_environment: "Windows 11 laptop, Intel CPU, 16 GB RAM, Python 3.11, CPU-only"
+team_members:
+  - name: "Ayush Raj"
+    email: "ayushraj2005.muz@gmail.com"
+methodology_summary: >
+  Two-phase pipeline respecting the 5-min/CPU/no-network constraint. Offline: a frozen
+  job requirement graph (positive aspects + the JD's explicit negatives), 47
+  evidence-based features per candidate, bge-small-en-v1.5 embeddings (two chunks per
+  candidate) matched against aspect queries, BM25 anchors, and 8-check profile
+  forensics for honeypots. Ranking step: NumPy over memory-mapped artifacts — hybrid
+  RRF retrieval (dense, BM25, corroborated-skill overlap, trajectory), evidence-weighted
+  rerank with multiplicative disqualifier penalties, a recruiter-simulation rubric
+  (interview/succeed/stay/reachable), and weighted fusion. Skills count only when
+  corroborated by career text or assessments, neutralizing keyword stuffers; aspect
+  embeddings recover plain-language fits; honeypots are excluded by consistency checks.
+  Reasoning strings are generated from verbatim profile facts with honest concerns.
