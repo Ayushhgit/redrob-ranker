@@ -4,6 +4,7 @@ __pycache__/
 artifacts/*.npy
 artifacts/chroma/
 artifacts/meta.json
+artifacts/_checkpoints/
 tests/sample_50.jsonl
 tests/sample_out.csv
 submission.csv
