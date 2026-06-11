@@ -1,0 +1,19 @@
+# Core ranking path (rank.py / precompute.py)
+numpy>=1.26
+sentence-transformers>=3.0
+torch>=2.2          # CPU build is sufficient: pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# API service
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+python-multipart>=0.0.9
+
+# Vector store (API path; the constrained ranking step uses raw NumPy)
+chromadb>=0.5
+
+# Dev / eval
+pytest>=8.0
+
+# Optional: offline LLM judge for rubric calibration (never used during ranking)
+# anthropic>=0.40
